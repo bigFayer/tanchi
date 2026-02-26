@@ -1,0 +1,6 @@
+@game-studio-director 使用 Agent Teams 立即组建完整 7 人生产团队（已放在 .claude/agents/）。
+
+开发文档是猫咪进纸箱_游戏策划文档_GDD
+
+严格执行 6 阶段流水线，每阶段自动生成里程碑报告 + 性能数据 + Git commit，并询问我是否继续。
+现在立刻创建团队并开始干活！

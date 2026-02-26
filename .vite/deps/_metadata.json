@@ -1,0 +1,15 @@
+{
+  "hash": "b9d576c5",
+  "configHash": "8ff6c5d8",
+  "lockfileHash": "d91ccc16",
+  "browserHash": "2e603ce3",
+  "optimized": {
+    "phaser": {
+      "src": "../../node_modules/phaser/dist/phaser.js",
+      "file": "phaser.js",
+      "fileHash": "cf5a6585",
+      "needsInterop": true
+    }
+  },
+  "chunks": {}
+}

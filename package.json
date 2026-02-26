@@ -1,0 +1,29 @@
+{
+  "name": "snake-deluxe",
+  "version": "1.0.0",
+  "description": "精美贪吃蛇微信小游戏 - Phaser 3 + TypeScript",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc && vite build",
+    "build:wechat": "tsc && vite build --mode wechat",
+    "preview": "vite preview",
+    "typecheck": "tsc --noEmit"
+  },
+  "keywords": [
+    "snake",
+    "phaser",
+    "wechat",
+    "minigame",
+    "typescript"
+  ],
+  "author": "Game Studio",
+  "license": "MIT",
+  "dependencies": {
+    "phaser": "^3.70.0"
+  },
+  "devDependencies": {
+    "typescript": "^5.3.3",
+    "vite": "^5.0.12"
+  }
+}
